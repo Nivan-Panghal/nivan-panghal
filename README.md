@@ -1,10 +1,10 @@
 # Hi, I'm Nivan Panghal
 
-20-year-old software engineer and product builder based in India (legal name: Nancy Panghal · agender).
+20-year-old software engineer and product builder based in India.
 
-I spend most of my time learning across science, history, cosmology, and software architecture—and turning what I learn into working code. My thinking is rooted in a bottom-up approach and continuous Bayesian updating.
+🌌 **[Explore my portfolio](https://nivan-panghal.github.io)**
 
-I enjoy rapid building, system design, and shipping features. However, I know my lane: I am an engineer, not a salesperson. Building Kurso taught me firsthand that while I love architecting platforms, handling customer support, sales, and user acquisition drains my energy. I do my best work when I can focus deeply on code, infrastructure, and product engineering.
+I spend most of my time learning across science, history, cosmology, and software architecture—and turning what I learn into working code.
 
 ---
 
